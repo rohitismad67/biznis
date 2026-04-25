@@ -1,0 +1,6 @@
+2026/04/26-00:53:04.654 6ae8 Reusing MANIFEST C:\projects\bizniss\whatsapp-sidecar\whatsapp-sidecar\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/26-00:53:04.668 6ae8 Recovering log #3
+2026/04/26-00:53:04.675 6ae8 Reusing old log C:\projects\bizniss\whatsapp-sidecar\whatsapp-sidecar\.wwebjs_auth\session\Default\Local Storage\leveldb/000003.log 
+2026/04/26-00:54:04.725 6ae8 Level-0 table #5: started
+2026/04/26-00:54:04.753 6ae8 Level-0 table #5: 17584 bytes OK
+2026/04/26-00:54:04.779 6ae8 Delete type=0 #3

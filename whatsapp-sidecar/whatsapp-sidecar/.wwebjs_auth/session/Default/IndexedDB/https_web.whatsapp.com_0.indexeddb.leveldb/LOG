@@ -1,0 +1,6 @@
+2026/04/26-00:58:29.730 3db0 Reusing MANIFEST C:\projects\bizniss\whatsapp-sidecar\whatsapp-sidecar\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/26-00:58:29.733 3db0 Recovering log #27
+2026/04/26-00:58:29.898 3db0 Reusing old log C:\projects\bizniss\whatsapp-sidecar\whatsapp-sidecar\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000027.log 
+2026/04/26-01:04:20.307 3db0 Level-0 table #32: started
+2026/04/26-01:04:20.424 3db0 Level-0 table #32: 1192503 bytes OK
+2026/04/26-01:04:20.435 3db0 Delete type=0 #27
